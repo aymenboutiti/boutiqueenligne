@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Artisan Pottery - Handcrafted Ceramics</title>
+    
+    <!-- Bootstrap CSS for enhanced responsiveness -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Font Awesome for icons -->
+    <script src="https://kit.fontawesome.com/your-fontawesome-kit.js" crossorigin="anonymous"></script>
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Google Fonts for typography -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header Section with Navigation -->
+    <header class="header-section">
+        <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+            <div class="container">
+                <!-- Brand Logo -->
+                <a class="navbar-brand fw-bold" href="#home">
+                    <span class="brand-text">Artisan Pottery</span>
+                </a>
+                
+                <!-- Mobile Toggle Button -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                
+                <!-- Navigation Menu -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#home">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#products">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#about">About</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="hero-overlay">
+            <div class="container">
+                <div class="row align-items-center min-vh-100">
+                    <div class="col-lg-6">
+                        <div class="hero-content">
+                            <h1 class="hero-title">Handcrafted Pottery for Modern Living</h1>
+                            <p class="hero-subtitle">Discover our collection of unique, artisan-crafted ceramics that bring beauty and functionality to your home.</p>
+                            <div class="hero-buttons">
+                                <a href="#products" class="btn btn-primary btn-lg me-3">Shop Collection</a>
+                                <a href="#about" class="btn btn-outline-light btn-lg">Learn More</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="products-section py-5">
+        <div class="container">
+            <!-- Section Header -->
+            <div class="row mb-5">
+                <div class="col-12 text-center">
+                    <h2 class="section-title">Featured Products</h2>
+                    <p class="section-subtitle">Each piece is carefully handcrafted by skilled artisans</p>
+                </div>
+            </div>
+            
+            <!-- Product Cards Grid -->
+            <div class="row g-4">
+                <!-- Product Card 1 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1746520352470-f233c99a5f6b?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTZ8fEFydGlzYW4lMjBCb3dsJTIwU2V0fGVufDB8fDB8fHww" 
+                                 alt="Handcrafted Ceramic Bowl" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Artisan Bowl Set</h3>
+                            <p class="product-description">A beautiful set of hand-thrown ceramic bowls perfect for everyday dining.</p>
+                            <div class="product-price">45 dt</div>
+                            <button class="btn btn-primary w-100">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Card 2 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1606160596333-0afbc139925c?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTF8fG1vcm5pbmclMjBjb2ZmZSUyMG11Z3xlbnwwfHwwfHx8MA%3D%3D" 
+                                 alt="Ceramic Coffee Mug" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Morning Coffee Mug</h3>
+                            <p class="product-description">Start your day with this perfectly sized ceramic mug with a comfortable grip.</p>
+                            <div class="product-price">28 dt</div>
+                            <button class="btn btn-primary w-100">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Card 3 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://images.unsplash.com/photo-1658280595889-04d0d5185baf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8ZGVjb3JhdGl2ZSUyMHZhc2V8ZW58MHx8MHx8fDA%3D" 
+                                 alt="Decorative Ceramic Vase" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Decorative Vase</h3>
+                            <p class="product-description">An elegant ceramic vase that adds a touch of sophistication to any room.</p>
+                            <div class="product-price">65 dt</div>
+                            <button class="btn btn-primary w-100">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Product Card 4 -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="product-card">
+                        <div class="product-image">
+                            <img src="https://plus.unsplash.com/premium_photo-1714702846311-0640bed50cb0?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTh8fHBsYXRlJTIwY29sbGVjdGlvbnxlbnwwfHwwfHx8MA%3D%3D" 
+                                 alt="Ceramic Dinner Plate" class="img-fluid">
+                            <div class="product-overlay">
+                                <button class="btn btn-light">Quick View</button>
+                            </div>
+                        </div>
+                        <div class="product-info">
+                            <h3 class="product-name">Dinner Plate Collection</h3>
+                            <p class="product-description">A complete set of handcrafted dinner plates for elegant table settings.</p>
+                            <div class="product-price">120 dt</div>
+                            <button class="btn btn-primary w-100">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section py-5 bg-light">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <h2 class="section-title">Our Story</h2>
+                    <p class="about-text">
+                        For over three decades, Artisan Pottery has been creating beautiful, functional ceramics 
+                        that celebrate the timeless art of pottery. Each piece is carefully handcrafted by our 
+                        skilled artisans using traditional techniques passed down through generations.
+                    </p>
+                    <p class="about-text">
+                        We believe that pottery should not only be beautiful but also enhance your daily life. 
+                        Our collection combines aesthetic appeal with practical functionality, creating pieces 
+                        that you'll treasure for years to come.
+                    </p>
+                    <button class="btn btn-primary">Learn More About Us</button>
+                </div>
+                <div class="col-lg-6">
+                    <img src="https://plus.unsplash.com/premium_photo-1703772891967-78a0630981cf?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTB8fGhhbmRjcmFmdCUyMHBvdHRlcnxlbnwwfHwwfHx8MA%3D%3D" 
+                         alt="Pottery Workshop" class="img-fluid rounded">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="contact" class="footer-section bg-dark text-light py-5">
+        <div class="container">
+            <div class="row">
+                <!-- Company Info -->
+                <div class="col-lg-4 mb-4">
+                    <h5 class="footer-title">Artisan Pottery</h5>
+                    <p class="footer-text">
+                        Creating beautiful, handcrafted ceramics for modern living. 
+                        Each piece tells a story of tradition, craftsmanship, and artistry.
+                    </p>
+                    <div class="social-links">
+                        <a href="#" class="social-link me-3">Facebook</a>
+                        <a href="#" class="social-link me-3">Instagram</a>
+                        <a href="#" class="social-link">Twitter</a>
+                    </div>
+                </div>
+                
+                <!-- Quick Links -->
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h6 class="footer-subtitle">Quick Links</h6>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#products">Products</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Customer Service -->
+                <div class="col-lg-3 col-md-6 mb-4">
+                    <h6 class="footer-subtitle">Customer Service</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                        <li><a href="#">Size Guide</a></li>
+                        <li><a href="#">Care Instructions</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Contact Info -->
+                <div class="col-lg-3 mb-4">
+                    <h6 class="footer-subtitle">Contact Us</h6>
+                    <div class="contact-info">
+                        <p><i class="fas fa-map-marker-alt me-2"></i>123 Artisan Street, Gomycode City, CC 12345</p>
+                        <p><i class="fas fa-phone me-2"></i>(216) 22 222 222</p>
+                        <p><i class="fas fa-envelope me-2"></i>info@artisanpottery.com</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Copyright -->
+            <hr class="my-4">
+            <div class="row">
+                <div class="col-12 text-center">
+                    <p class="copyright-text">&copy; 2024 Artisan Pottery. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+   
+</body>
+</html>
